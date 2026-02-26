@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+  <meta charset="UTF-8">
+  <title>Strategic Distribution Optimization - Iran</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Strategic Distribution Optimization - Iran</h1>
+
+<label for="kInput">Number of Centers (k): </label>
+<input type="number" id="kInput" value="7" min="1" max="31">
+<button onclick="runModel()">Run Optimization</button>
+<button onclick="exportMap()">Save Map as PNG</button>
+<button onclick="exportAnalysis()">Save Analysis</button>
+
+<canvas id="mapCanvas" width="900" height="600"></canvas>
+<div id="result"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
